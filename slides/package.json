@@ -1,0 +1,10 @@
+{
+  "name": "tamper-report-slides",
+  "private": true,
+  "scripts": {
+    "build": "ARCDECK_DIVIDERS=true node generate_pptx.js ocean"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}

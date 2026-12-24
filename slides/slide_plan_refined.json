@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "title": "Model Tampering Report",
+    "author": "Xuzhong Wang",
+    "organization": "Affiliation",
+    "publish_date": "Date"
+  },
+  "slides": [
+    {
+      "template_id": "T1_TextOnly",
+      "section": "section_title",
+      "title": "Slide Title",
+      "bullets": [
+        { "text": "First point", "sub": ["Supporting detail"] },
+        { "text": "Second point", "sub": ["Supporting detail"] },
+        "Third point, with \\textbf{bold} and \\textcolor{blue}{accent} emphasis"
+      ],
+      "paragraph": "",
+      "images": [],
+      "tables": [],
+      "visual_element": null
+    },
+    {
+      "template_id": "T1_TextOnly",
+      "section": "section_title",
+      "title": "Slide Title: Text and Diagram",
+      "bullets": [
+        "First point",
+        "Second point"
+      ],
+      "paragraph": "",
+      "images": [],
+      "tables": [],
+      "visual_element": {
+        "type": "process_flow",
+        "items": [
+          { "label": "Step 1", "sublabel": "Description" },
+          { "label": "Step 2", "sublabel": "Description" },
+          { "label": "Step 3", "sublabel": "Description" }
+        ]
+      }
+    },
+    {
+      "template_id": "T4_ImageTop",
+      "section": "section_title",
+      "title": "Slide Title: Wide Figure",
+      "bullets": [
+        "First point",
+        "Second point"
+      ],
+      "paragraph": "",
+      "images": ["placeholder_wide.png"],
+      "tables": [],
+      "visual_element": null
+    },
+    {
+      "template_id": "T2_ImageRight",
+      "section": "section_title",
+      "title": "Slide Title: Side Figure",
+      "bullets": [
+        { "text": "First point", "sub": ["Supporting detail"] },
+        { "text": "Second point", "sub": ["Supporting detail"] },
+        "Third point"
+      ],
+      "paragraph": "",
+      "images": ["placeholder_square.png"],
+      "tables": [],
+      "visual_element": null
+    },
+    {
+      "template_id": "T8_Conclusion",
+      "section": "section_title",
+      "title": "Takeaways",
+      "bullets": [
+        "First takeaway",
+        "Second takeaway",
+        "Third takeaway"
+      ],
+      "paragraph": "",
+      "images": [],
+      "tables": [],
+      "visual_element": null
+    }
+  ]
+}
